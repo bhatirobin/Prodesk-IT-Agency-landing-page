@@ -1,0 +1,8 @@
+/* ─── FAQ ─── */
+    .faq-item { border-bottom:1px solid rgba(255,255,255,.06); }
+    .faq-btn { width:100%; text-align:left; background:none; border:none; cursor:pointer; color:#e2eaf5; font-family:'Instrument Sans',sans-serif; font-size:1rem; font-weight:600; padding:1.25rem 0; display:flex; justify-content:space-between; align-items:center; gap:1rem; }
+    .faq-icon { width:28px; height:28px; border-radius:50%; border:1px solid rgba(20,185,138,.4); color:var(--teal); display:flex; align-items:center; justify-content:center; font-size:1.1rem; flex-shrink:0; transition:transform .3s ease, background .3s; }
+    .faq-item.open .faq-icon { transform:rotate(45deg); background:rgba(20,185,138,.15); }
+    .faq-body { max-height:0; overflow:hidden; transition:max-height .4s cubic-bezier(.4,0,.2,1), padding .4s ease; }
+    .faq-item.open .faq-body { max-height:300px; padding-bottom:1.25rem; }
+    .faq-body p { color:#64748b; line-height:1.75; font-size:.9rem; }

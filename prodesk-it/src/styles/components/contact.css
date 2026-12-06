@@ -1,0 +1,10 @@
+/* ─── CONTACT ─── */
+    .input-field {
+      width:100%; padding:.85rem 1.1rem; border-radius:12px;
+      background:rgba(255,255,255,.04); border:1px solid rgba(255,255,255,.1);
+      color:#e2eaf5; font-family:'Instrument Sans',sans-serif; font-size:.9rem;
+      transition:border-color .25s, box-shadow .25s, background .25s;
+      outline:none;
+    }
+    .input-field::placeholder { color:#475569; }
+    .input-field:focus { border-color:var(--teal); box-shadow:0 0 0 3px rgba(20,185,138,.15); background:rgba(20,185,138,.04); }

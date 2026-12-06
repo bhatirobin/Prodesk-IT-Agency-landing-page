@@ -1,0 +1,80 @@
+<section id="pricing" style="padding:7rem 0;background:var(--ink-dark);">
+  <div style="max-width:1280px;margin:0 auto;padding:0 1.5rem;">
+    <div style="text-align:center;max-width:600px;margin:0 auto 4rem;" class="reveal">
+      <span class="section-label">Pricing Plans</span>
+      <h2 class="section-title" style="font-size:clamp(2.25rem,4vw,3.5rem);margin-bottom:1rem;">
+        Transparent <span class="grad">Pricing</span>
+      </h2>
+      <p style="color:#64748b;font-size:1.05rem;line-height:1.65;">No hidden fees. Pick a plan and scale as you grow.</p>
+
+      <!-- Billing toggle -->
+      <div style="display:inline-flex;align-items:center;gap:.75rem;margin-top:1.5rem;padding:.4rem;border-radius:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);">
+        <button data-action="set-billing" data-billing="monthly" id="b-monthly" style="padding:.45rem 1.1rem;border-radius:8px;border:none;cursor:pointer;font-size:.82rem;font-weight:600;background:var(--teal);color:#fff;transition:all .25s;">Monthly</button>
+        <button data-action="set-billing" data-billing="annual"  id="b-annual"  style="padding:.45rem 1.1rem;border-radius:8px;border:none;cursor:pointer;font-size:.82rem;font-weight:600;background:transparent;color:#64748b;transition:all .25s;">Annual <span style="color:var(--teal);">-20%</span></button>
+      </div>
+    </div>
+
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem;align-items:start;">
+
+      <!-- Starter -->
+      <div class="price-card reveal" style="padding:2.25rem;transition-delay:0s;">
+        <p style="font-family:'Cabinet Grotesk',sans-serif;font-weight:800;color:#e2eaf5;font-size:1.05rem;margin-bottom:.25rem;">Starter</p>
+        <p style="color:#475569;font-size:.85rem;margin-bottom:1.5rem;">Perfect for small businesses</p>
+        <div style="margin-bottom:2rem;">
+          <span style="font-family:'Cabinet Grotesk',sans-serif;font-weight:900;font-size:3rem;color:#e2eaf5;" id="p-starter">$499</span>
+          <span style="color:#475569;font-size:.85rem;">/month</span>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:.85rem;margin-bottom:2rem;">
+          <div class="check-item"><span class="check">✓</span> SEO Audit & Optimization</div>
+          <div class="check-item"><span class="check">✓</span> 5-Page Website Build</div>
+          <div class="check-item"><span class="check">✓</span> Monthly Analytics Report</div>
+          <div class="check-item"><span class="check">✓</span> Email Support</div>
+          <div class="check-item"><span class="cross">✗</span> <span style="text-decoration:line-through;opacity:.5;">PPC Campaigns</span></div>
+          <div class="check-item"><span class="cross">✗</span> <span style="text-decoration:line-through;opacity:.5;">Dedicated Account Manager</span></div>
+        </div>
+        <a href="#contact" class="btn-ghost" style="width:100%;justify-content:center;">Get Started</a>
+      </div>
+
+      <!-- Growth (featured) -->
+      <div class="price-card featured reveal" style="padding:2.25rem;transition-delay:.1s;">
+        <div class="glow-top"></div>
+        <div style="position:absolute;top:-1px;left:50%;transform:translateX(-50%);padding:.3rem 1.1rem;border-radius:0 0 10px 10px;background:var(--teal);color:#fff;font-size:.72rem;font-weight:700;white-space:nowrap;">Most Popular</div>
+        <p style="font-family:'Cabinet Grotesk',sans-serif;font-weight:800;color:#e2eaf5;font-size:1.05rem;margin-bottom:.25rem;margin-top:1rem;">Growth</p>
+        <p style="color:#475569;font-size:.85rem;margin-bottom:1.5rem;">For growing businesses</p>
+        <div style="margin-bottom:2rem;">
+          <span style="font-family:'Cabinet Grotesk',sans-serif;font-weight:900;font-size:3rem;color:#e2eaf5;" id="p-growth">$999</span>
+          <span style="color:#475569;font-size:.85rem;">/month</span>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:.85rem;margin-bottom:2rem;">
+          <div class="check-item"><span class="check">✓</span> Everything in Starter</div>
+          <div class="check-item"><span class="check">✓</span> PPC Campaign Management</div>
+          <div class="check-item"><span class="check">✓</span> Social Media Marketing</div>
+          <div class="check-item"><span class="check">✓</span> Custom Dashboards</div>
+          <div class="check-item"><span class="check">✓</span> Dedicated Account Manager</div>
+          <div class="check-item"><span class="cross">✗</span> <span style="text-decoration:line-through;opacity:.5;">White-Label Reports</span></div>
+        </div>
+        <a href="#contact" class="btn-primary" style="width:100%;justify-content:center;">Get Started →</a>
+      </div>
+
+      <!-- Enterprise -->
+      <div class="price-card reveal" style="padding:2.25rem;transition-delay:.2s;">
+        <p style="font-family:'Cabinet Grotesk',sans-serif;font-weight:800;color:#e2eaf5;font-size:1.05rem;margin-bottom:.25rem;">Enterprise</p>
+        <p style="color:#475569;font-size:.85rem;margin-bottom:1.5rem;">For large organisations</p>
+        <div style="margin-bottom:2rem;">
+          <span style="font-family:'Cabinet Grotesk',sans-serif;font-weight:900;font-size:3rem;color:#e2eaf5;" id="p-enterprise">$2,499</span>
+          <span style="color:#475569;font-size:.85rem;">/month</span>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:.85rem;margin-bottom:2rem;">
+          <div class="check-item"><span class="check">✓</span> Everything in Growth</div>
+          <div class="check-item"><span class="check">✓</span> Full-Stack Dev Team</div>
+          <div class="check-item"><span class="check">✓</span> White-Label Reports</div>
+          <div class="check-item"><span class="check">✓</span> Cloud & DevOps Support</div>
+          <div class="check-item"><span class="check">✓</span> Priority 24/7 Support</div>
+          <div class="check-item"><span class="check">✓</span> Custom SLA</div>
+        </div>
+        <a href="#contact" class="btn-ghost" style="width:100%;justify-content:center;">Contact Sales</a>
+      </div>
+
+    </div>
+  </div>
+</section>

@@ -1,0 +1,16 @@
+/* LIGHT MODE */
+html:not(.dark) body { background:#f8fdfb; color:#0a1120; }
+html:not(.dark) #home { background:radial-gradient(ellipse 90% 70% at 50% -5%,rgba(20,185,138,.1) 0%,transparent 65%), #f0fdf9; }
+html:not(.dark) .svc-card, html:not(.dark) .testi-card, html:not(.dark) .step-box, html:not(.dark) .price-card { background:rgba(255,255,255,.9); border-color:rgba(20,185,138,.15); }
+html:not(.dark) .hero-card { background:rgba(255,255,255,.95); border-color:rgba(20,185,138,.25); }
+html:not(.dark) .section-title { color:#0a1120; }
+html:not(.dark) .input-field { background:rgba(0,0,0,.03); border-color:rgba(0,0,0,.1); color:#0a1120; }
+html:not(.dark) .input-field:focus { border-color:var(--teal); background:rgba(20,185,138,.03); }
+html:not(.dark) footer { background:#ecfdf5; }
+html:not(.dark) #nav { background:rgba(240,253,249,.85); border-color:rgba(20,185,138,.15); }
+html:not(.dark) .nav-link { color:#475569; }
+html:not(.dark) .nav-link:hover { color:#0a1120; }
+html:not(.dark) .check-item { color:#475569; }
+html:not(.dark) .faq-btn { color:#0a1120; }
+html:not(.dark) .faq-body p { color:#64748b; }
+html:not(.dark) .stat-bar { border-color:rgba(0,0,0,.08); }

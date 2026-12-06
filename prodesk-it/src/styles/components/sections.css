@@ -1,0 +1,4 @@
+/* ─── SECTION COMMON ─── */
+    section { position:relative; overflow:hidden; }
+    .section-label { font-size:.72rem; font-weight:700; letter-spacing:.18em; text-transform:uppercase; color:var(--teal); margin-bottom:1rem; display:block; }
+    .section-title { font-family:'Cabinet Grotesk',sans-serif; font-weight:900; color:#e2eaf5; line-height:1.08; }

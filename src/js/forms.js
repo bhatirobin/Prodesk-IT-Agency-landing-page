@@ -1,0 +1,1 @@
+export function initForms(){document.querySelectorAll('[data-action=submit-form]').forEach(b=>b.addEventListener('click',()=>{b.textContent='✅ Message Sent!';b.disabled=true;b.style.opacity='.7';setTimeout(()=>{b.textContent='Send Message →';b.disabled=false;b.style.opacity='1'},3000)}))}

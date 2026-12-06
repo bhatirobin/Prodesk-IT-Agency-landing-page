@@ -1,0 +1,176 @@
+<section id="home" class="noise-overlay" style="padding:6rem 0 5rem;">
+  <div class="grid-mesh"></div>
+
+  <!-- BG blobs -->
+  <div class="blob float" style="position:absolute;top:8%;left:-10%;width:420px;height:420px;background:rgba(20,185,138,.07);pointer-events:none;z-index:0;"></div>
+  <div class="blob float-d1" style="position:absolute;bottom:5%;right:-8%;width:360px;height:360px;background:rgba(45,212,170,.05);pointer-events:none;z-index:0;"></div>
+
+  <div style="max-width:1280px;margin:0 auto;padding:0 1.5rem;position:relative;z-index:2;">
+    <div style="display:flex;flex-wrap:wrap;align-items:center;gap:4rem;">
+
+      <!-- Left -->
+      <div style="flex:1;min-width:300px;" class="reveal">
+        <div style="display:inline-flex;align-items:center;gap:.5rem;padding:.4rem 1rem;border-radius:999px;border:1px solid rgba(20,185,138,.3);background:rgba(20,185,138,.08);margin-bottom:1.75rem;">
+          <span style="width:6px;height:6px;border-radius:50%;background:var(--teal);animation:ping 1.5s infinite;"></span>
+          <span style="font-size:.75rem;font-weight:700;color:var(--teal);letter-spacing:.08em;">Trusted by 200+ Global Brands</span>
+        </div>
+        @keyframes ping{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.5;transform:scale(1.5)}}
+
+        <h1 style="font-family:'Cabinet Grotesk',sans-serif;font-weight:900;font-size:clamp(3rem,6vw,5.5rem);line-height:1.04;margin-bottom:1.5rem;color:#e2eaf5;">
+          We Build<br>
+          <span class="shimmer-txt">Digital</span><br>
+          Experiences
+        </h1>
+
+        <p style="color:#64748b;font-size:1.1rem;line-height:1.75;max-width:520px;margin-bottom:2.25rem;">
+          Prodesk IT crafts powerful digital strategies — from blazing-fast websites to data-driven marketing — that turn visitors into loyal customers and drive measurable growth.
+        </p>
+
+        <div style="display:flex;flex-wrap:wrap;gap:1rem;margin-bottom:2.5rem;">
+          <a href="#contact" class="btn-primary">
+            Start Your Project
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+          </a>
+          <a href="#services" class="btn-ghost">View Services</a>
+        </div>
+
+        <!-- Stats row -->
+        <div style="display:flex;flex-wrap:wrap;gap:2rem;align-items:center;">
+          <div>
+            <p style="font-family:'Cabinet Grotesk',sans-serif;font-weight:900;font-size:1.8rem;color:#e2eaf5;">200<span style="color:var(--teal);">+</span></p>
+            <p style="font-size:.75rem;color:#475569;margin-top:2px;">Happy Clients</p>
+          </div>
+          <div style="width:1px;height:36px;background:rgba(255,255,255,.1);"></div>
+          <div>
+            <p style="font-family:'Cabinet Grotesk',sans-serif;font-weight:900;font-size:1.8rem;color:#e2eaf5;">98<span style="color:var(--teal);">%</span></p>
+            <p style="font-size:.75rem;color:#475569;margin-top:2px;">Satisfaction Rate</p>
+          </div>
+          <div style="width:1px;height:36px;background:rgba(255,255,255,.1);"></div>
+          <div>
+            <p style="font-family:'Cabinet Grotesk',sans-serif;font-weight:900;font-size:1.8rem;color:#e2eaf5;">5<span style="color:var(--teal);">x</span></p>
+            <p style="font-size:.75rem;color:#475569;margin-top:2px;">Average ROI</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Dashboard card -->
+      <div style="flex:1;min-width:280px;display:flex;justify-content:center;position:relative;" class="rev-r">
+        <div class="hero-card float" style="width:100%;max-width:400px;">
+          <!-- Window chrome -->
+          <div style="display:flex;align-items:center;gap:.5rem;padding:1rem 1.25rem;border-bottom:1px solid rgba(255,255,255,.06);">
+            <span style="width:11px;height:11px;border-radius:50%;background:#ff5f57;opacity:.8;"></span>
+            <span style="width:11px;height:11px;border-radius:50%;background:#febc2e;opacity:.8;"></span>
+            <span style="width:11px;height:11px;border-radius:50%;background:var(--teal);opacity:.8;"></span>
+            <span style="margin-left:.75rem;font-size:.7rem;color:#475569;font-family:monospace;">prodesk-dashboard.app</span>
+          </div>
+
+          <div style="padding:1.5rem;">
+            <!-- Tab switcher -->
+            <div style="display:flex;gap:.5rem;margin-bottom:1.25rem;">
+              <button data-action="switch-tab" data-tab="0" class="dash-tab active" style="flex:1;padding:.45rem;border-radius:8px;border:none;cursor:pointer;font-size:.75rem;font-weight:600;transition:all .2s;">Overview</button>
+              <button data-action="switch-tab" data-tab="1" class="dash-tab" style="flex:1;padding:.45rem;border-radius:8px;border:none;cursor:pointer;font-size:.75rem;font-weight:600;transition:all .2s;">Traffic</button>
+              <button data-action="switch-tab" data-tab="2" class="dash-tab" style="flex:1;padding:.45rem;border-radius:8px;border:none;cursor:pointer;font-size:.75rem;font-weight:600;transition:all .2s;">Revenue</button>
+            </div>
+
+            <!-- Tab panels -->
+            <div id="tab-0">
+              <p style="font-size:.7rem;color:#475569;margin-bottom:.75rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;">Campaign Performance</p>
+              <div style="display:flex;align-items:flex-end;gap:4px;height:90px;margin-bottom:1rem;">
+                <div class="bar" style="flex:1;background:rgba(20,185,138,.25);animation-delay:.1s;height:45%;"></div>
+                <div class="bar" style="flex:1;background:rgba(20,185,138,.35);animation-delay:.2s;height:62%;"></div>
+                <div class="bar" style="flex:1;background:rgba(20,185,138,.5);animation-delay:.3s;height:55%;"></div>
+                <div class="bar" style="flex:1;background:rgba(20,185,138,.7);animation-delay:.4s;height:80%;"></div>
+                <div class="bar" style="flex:1;background:rgba(20,185,138,.85);animation-delay:.5s;height:72%;"></div>
+                <div class="bar" style="flex:1;background:linear-gradient(to top,var(--teal),var(--teal-light));animation-delay:.6s;height:96%;box-shadow:0 0 12px rgba(20,185,138,.5);"></div>
+                <div class="bar" style="flex:1;background:rgba(20,185,138,.6);animation-delay:.7s;height:68%;"></div>
+              </div>
+              <div style="display:grid;grid-template-columns:1fr 1fr;gap:.6rem;">
+                <div style="padding:.75rem;border-radius:12px;background:rgba(20,185,138,.08);border:1px solid rgba(20,185,138,.2);">
+                  <p style="font-size:.65rem;color:#475569;margin-bottom:.2rem;">Organic Traffic</p>
+                  <p style="font-family:'Cabinet Grotesk',sans-serif;font-weight:800;color:var(--teal);font-size:1.1rem;">↑ 234%</p>
+                </div>
+                <div style="padding:.75rem;border-radius:12px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);">
+                  <p style="font-size:.65rem;color:#475569;margin-bottom:.2rem;">Conversions</p>
+                  <p style="font-family:'Cabinet Grotesk',sans-serif;font-weight:800;color:#e2eaf5;font-size:1.1rem;">↑ 89%</p>
+                </div>
+              </div>
+            </div>
+
+            <div id="tab-1" style="display:none;">
+              <p style="font-size:.7rem;color:#475569;margin-bottom:.75rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;">Monthly Visitors</p>
+              <div style="display:flex;align-items:flex-end;gap:4px;height:90px;margin-bottom:1rem;">
+                <div class="bar" style="flex:1;background:rgba(94,234,198,.2);animation-delay:.1s;height:30%;"></div>
+                <div class="bar" style="flex:1;background:rgba(94,234,198,.35);animation-delay:.2s;height:50%;"></div>
+                <div class="bar" style="flex:1;background:rgba(94,234,198,.5);animation-delay:.3s;height:40%;"></div>
+                <div class="bar" style="flex:1;background:rgba(94,234,198,.65);animation-delay:.4s;height:70%;"></div>
+                <div class="bar" style="flex:1;background:rgba(94,234,198,.8);animation-delay:.5s;height:60%;"></div>
+                <div class="bar" style="flex:1;background:linear-gradient(to top,#5eeac6,#a7f3d0);animation-delay:.6s;height:92%;box-shadow:0 0 12px rgba(94,234,198,.4);"></div>
+                <div class="bar" style="flex:1;background:rgba(94,234,198,.5);animation-delay:.7s;height:75%;"></div>
+              </div>
+              <div style="display:grid;grid-template-columns:1fr 1fr;gap:.6rem;">
+                <div style="padding:.75rem;border-radius:12px;background:rgba(20,185,138,.08);border:1px solid rgba(20,185,138,.2);">
+                  <p style="font-size:.65rem;color:#475569;margin-bottom:.2rem;">This Month</p>
+                  <p style="font-family:'Cabinet Grotesk',sans-serif;font-weight:800;color:var(--teal);font-size:1.1rem;">82.4K</p>
+                </div>
+                <div style="padding:.75rem;border-radius:12px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);">
+                  <p style="font-size:.65rem;color:#475569;margin-bottom:.2rem;">Bounce Rate</p>
+                  <p style="font-family:'Cabinet Grotesk',sans-serif;font-weight:800;color:#e2eaf5;font-size:1.1rem;">↓ 18%</p>
+                </div>
+              </div>
+            </div>
+
+            <div id="tab-2" style="display:none;">
+              <p style="font-size:.7rem;color:#475569;margin-bottom:.75rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;">Revenue Growth</p>
+              <div style="display:flex;align-items:flex-end;gap:4px;height:90px;margin-bottom:1rem;">
+                <div class="bar" style="flex:1;background:rgba(167,243,208,.2);animation-delay:.1s;height:25%;"></div>
+                <div class="bar" style="flex:1;background:rgba(167,243,208,.3);animation-delay:.2s;height:42%;"></div>
+                <div class="bar" style="flex:1;background:rgba(167,243,208,.45);animation-delay:.3s;height:58%;"></div>
+                <div class="bar" style="flex:1;background:rgba(167,243,208,.6);animation-delay:.4s;height:65%;"></div>
+                <div class="bar" style="flex:1;background:rgba(167,243,208,.75);animation-delay:.5s;height:78%;"></div>
+                <div class="bar" style="flex:1;background:linear-gradient(to top,#a7f3d0,#d1fae5);animation-delay:.6s;height:94%;box-shadow:0 0 12px rgba(167,243,208,.4);"></div>
+                <div class="bar" style="flex:1;background:rgba(167,243,208,.55);animation-delay:.7s;height:82%;"></div>
+              </div>
+              <div style="display:grid;grid-template-columns:1fr 1fr;gap:.6rem;">
+                <div style="padding:.75rem;border-radius:12px;background:rgba(20,185,138,.08);border:1px solid rgba(20,185,138,.2);">
+                  <p style="font-size:.65rem;color:#475569;margin-bottom:.2rem;">MRR</p>
+                  <p style="font-family:'Cabinet Grotesk',sans-serif;font-weight:800;color:var(--teal);font-size:1.1rem;">$48.2K</p>
+                </div>
+                <div style="padding:.75rem;border-radius:12px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);">
+                  <p style="font-size:.65rem;color:#475569;margin-bottom:.2rem;">Growth</p>
+                  <p style="font-family:'Cabinet Grotesk',sans-serif;font-weight:800;color:#e2eaf5;font-size:1.1rem;">+340%</p>
+                </div>
+              </div>
+            </div>
+
+            <div style="margin-top:.9rem;display:flex;align-items:center;gap:.75rem;padding:.75rem;border-radius:12px;background:rgba(20,185,138,.06);border:1px solid rgba(20,185,138,.15);">
+              <div style="width:32px;height:32px;border-radius:10px;background:linear-gradient(135deg,var(--teal),#0d9370);display:flex;align-items:center;justify-content:center;font-size:.9rem;flex-shrink:0;">🚀</div>
+              <div>
+                <p style="font-size:.75rem;font-weight:600;color:#e2eaf5;">Campaign live!</p>
+                <p style="font-size:.68rem;color:#475569;">3,241 new visitors today</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Floating badges -->
+        <div class="float-d2" style="position:absolute;top:-1.5rem;right:-1.5rem;background:linear-gradient(135deg,var(--teal),#0d9370);border-radius:14px;padding:.75rem 1rem;box-shadow:0 12px 32px rgba(20,185,138,.45);">
+          <p style="font-size:.8rem;font-weight:800;color:#fff;">⭐ 5.0</p>
+          <p style="font-size:.65rem;color:rgba(255,255,255,.8);">Top Rated</p>
+        </div>
+        <div class="float" style="position:absolute;bottom:-1.5rem;left:-1.5rem;background:rgba(13,22,40,.95);border:1px solid rgba(20,185,138,.3);border-radius:14px;padding:.7rem 1.1rem;box-shadow:0 12px 32px rgba(0,0,0,.5);animation-delay:.5s;">
+          <p style="font-size:.68rem;color:#475569;">Projects Done</p>
+          <p style="font-family:'Cabinet Grotesk',sans-serif;font-weight:900;font-size:1.3rem;color:var(--teal);">500+</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Scroll cue -->
+  <a href="#logos" style="position:absolute;bottom:2rem;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:.4rem;color:#334155;text-decoration:none;font-size:.7rem;letter-spacing:.15em;text-transform:uppercase;transition:color .25s;">
+    Scroll
+    <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" style="animation:floatY 1.8s ease-in-out infinite;"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+  </a>
+</section>
+
+

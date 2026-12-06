@@ -1,0 +1,13 @@
+/* ─── PRICING ─── */
+    .price-card {
+      background:linear-gradient(150deg,rgba(13,22,40,.9),rgba(8,15,30,.95));
+      border:1px solid rgba(255,255,255,.07); border-radius:24px; position:relative; overflow:hidden;
+      transition: transform .35s cubic-bezier(.34,1.56,.64,1), box-shadow .35s, border-color .35s;
+    }
+    .price-card:hover { transform:translateY(-10px) scale(1.02); }
+    .price-card.featured { border-color:rgba(20,185,138,.5); box-shadow:0 0 60px rgba(20,185,138,.15), 0 0 0 1px rgba(20,185,138,.2); }
+    .price-card.featured:hover { box-shadow:0 30px 80px rgba(20,185,138,.3); }
+    .price-card .glow-top { position:absolute; top:-80px; left:50%; transform:translateX(-50%); width:200px; height:200px; background:radial-gradient(circle,rgba(20,185,138,.3),transparent 70%); pointer-events:none; }
+    .check-item { display:flex; align-items:center; gap:.75rem; color:#94a3b8; font-size:.88rem; }
+    .check-item .check { color:var(--teal); font-weight:700; }
+    .check-item .cross { color:#475569; }

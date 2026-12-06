@@ -1,0 +1,2 @@
+/* ─── PROGRESS BAR ─── */
+    #read-progress { position:fixed; top:0; left:0; height:2px; background:linear-gradient(90deg,var(--teal),var(--teal-light)); z-index:200; width:0%; transition:width .1s linear; }

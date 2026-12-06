@@ -1,0 +1,8 @@
+/* ─── PROCESS STEPS ─── */
+    .step-box {
+      background: linear-gradient(145deg,rgba(13,22,40,.8),rgba(8,15,30,.9));
+      border:1px solid rgba(255,255,255,.07); border-radius:20px;
+      transition: transform .3s ease, border-color .3s ease, box-shadow .3s ease;
+    }
+    .step-box:hover { transform:translateY(-8px); border-color:rgba(20,185,138,.3); box-shadow:0 24px 48px rgba(20,185,138,.1); }
+    .step-num { font-family:'Cabinet Grotesk',sans-serif; font-weight:900; font-size:3.5rem; color:rgba(20,185,138,.08); line-height:1; position:absolute; top:1rem; right:1.5rem; pointer-events:none; }

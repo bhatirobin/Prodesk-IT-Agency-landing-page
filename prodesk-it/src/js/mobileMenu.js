@@ -1,0 +1,1 @@
+export function initMobileMenu(){const m=document.getElementById('mob-menu');document.getElementById('ham').addEventListener('click',()=>m.classList.toggle('open'));document.querySelectorAll('[data-action=close-mobile-menu]').forEach(a=>a.addEventListener('click',()=>m.classList.remove('open')))}

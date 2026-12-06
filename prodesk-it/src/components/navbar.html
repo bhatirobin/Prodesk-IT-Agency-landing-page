@@ -1,0 +1,45 @@
+<header id="nav">
+  <div style="max-width:1280px;margin:0 auto;padding:0 1.5rem;height:68px;display:flex;align-items:center;justify-content:space-between;gap:1.5rem;">
+
+    <!-- Logo -->
+    <a href="#home" style="display:flex;align-items:center;gap:.6rem;text-decoration:none;flex-shrink:0;">
+      <img src="https://prodesk.in/assets/images/img_11b1956777.png" alt="Prodesk IT" style="width:36px;height:36px;border-radius:10px;object-fit:cover;box-shadow:0 4px 16px rgba(20,185,138,.4);">
+      <span style="font-family:'Cabinet Grotesk',sans-serif;font-weight:900;font-size:1.15rem;">
+        <span class="grad">Prodesk</span><span style="color:#e2eaf5;"> IT</span>
+      </span>
+    </a>
+
+    <!-- Desktop nav -->
+    <nav style="display:flex;align-items:center;gap:2rem;" class="hidden-mobile">
+      <a href="#home"      class="nav-link">Home</a>
+      <a href="#about"     class="nav-link">About</a>
+      <a href="#services"  class="nav-link">Services</a>
+      <a href="#pricing"   class="nav-link">Pricing</a>
+      <a href="#process"   class="nav-link">Process</a>
+      <a href="#contact"   class="nav-link">Contact</a>
+    </nav>
+
+    <div style="display:flex;align-items:center;gap:1rem;flex-shrink:0;">
+      <div class="toggle-wrap on" id="themeToggle"><div class="toggle-knob on" id="themeKnob">🌙</div></div>
+      <a href="#contact" class="btn-primary hidden-mobile" style="padding:.65rem 1.25rem;font-size:.85rem;">Get Started →</a>
+      <button id="ham" aria-label="Menu" style="background:none;border:none;cursor:pointer;color:#94a3b8;display:none;" class="show-mobile">
+        <svg id="ham-icon" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile menu -->
+  <div id="mob-menu">
+    <nav style="display:flex;flex-direction:column;padding:1rem 1.5rem 1.5rem;gap:.75rem;border-top:1px solid rgba(255,255,255,.06);">
+      <a href="#home"     style="color:#94a3b8;font-weight:500;text-decoration:none;padding:.5rem 0;" data-action="close-mobile-menu">Home</a>
+      <a href="#about"    style="color:#94a3b8;font-weight:500;text-decoration:none;padding:.5rem 0;" data-action="close-mobile-menu">About</a>
+      <a href="#services" style="color:#94a3b8;font-weight:500;text-decoration:none;padding:.5rem 0;" data-action="close-mobile-menu">Services</a>
+      <a href="#pricing"  style="color:#b8ab94;font-weight:500;text-decoration:none;padding:.5rem 0;" data-action="close-mobile-menu">Pricing</a>
+      <a href="#process"  style="color:#9694b8;font-weight:500;text-decoration:none;padding:.5rem 0;" data-action="close-mobile-menu">Process</a>
+      <a href="#contact"  style="color:#b894a1;font-weight:500;text-decoration:none;padding:.5rem 0;" data-action="close-mobile-menu">Contact</a>
+      <a href="#contact"  class="btn-primary" style="margin-top:.5rem;justify-content:center;" data-action="close-mobile-menu">Get Started →</a>
+    </nav>
+  </div>
+</header>
+
+

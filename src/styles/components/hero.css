@@ -1,0 +1,15 @@
+/* ─── HERO ─── */
+    #home {
+      min-height:100vh; display:flex; align-items:center; padding-top:5rem;
+      background: radial-gradient(ellipse 90% 70% at 50% -5%, rgba(20,185,138,.2) 0%, transparent 65%),
+                  radial-gradient(ellipse 50% 50% at 85% 85%, rgba(45,212,170,.12) 0%, transparent 55%),
+                  var(--ink-dark);
+      position:relative; overflow:hidden;
+    }
+    .grid-mesh {
+      position:absolute; inset:0; pointer-events:none;
+      background-image: linear-gradient(rgba(20,185,138,.04) 1px, transparent 1px),
+                        linear-gradient(90deg, rgba(20,185,138,.04) 1px, transparent 1px);
+      background-size:72px 72px;
+      mask-image: radial-gradient(ellipse 80% 80% at center, black 30%, transparent 100%);
+    }

@@ -1,0 +1,17 @@
+/* ─── SERVICE CARDS ─── */
+    .svc-card {
+      background: linear-gradient(145deg, rgba(13,22,40,.9) 0%, rgba(8,15,30,.95) 100%);
+      border: 1px solid rgba(255,255,255,.06); border-radius:var(--radius-card);
+      transition: transform .35s cubic-bezier(.34,1.56,.64,1), box-shadow .35s ease, border-color .35s ease;
+      position:relative; overflow:hidden;
+    }
+    .svc-card::before {
+      content:''; position:absolute; inset:0; opacity:0;
+      background: radial-gradient(ellipse at top left, rgba(20,185,138,.1) 0%, transparent 70%);
+      transition: opacity .4s ease;
+    }
+    .svc-card:hover { transform:translateY(-10px) scale(1.015); border-color:rgba(20,185,138,.35); box-shadow:0 30px 60px rgba(20,185,138,.12), 0 0 0 1px rgba(20,185,138,.2); }
+    .svc-card:hover::before { opacity:1; }
+    .svc-icon { width:56px; height:56px; border-radius:16px; background:rgba(20,185,138,.12); border:1px solid rgba(20,185,138,.25); display:flex; align-items:center; justify-content:center; font-size:1.5rem; transition:transform .4s cubic-bezier(.34,1.56,.64,1); }
+    .svc-card:hover .svc-icon { transform:scale(1.2) rotate(8deg); }
+    .tag { font-size:.7rem; padding:.2rem .6rem; border-radius:6px; background:rgba(20,185,138,.1); color:var(--teal); font-weight:500; }

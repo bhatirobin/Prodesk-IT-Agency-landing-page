@@ -1,0 +1,1 @@
+export function initThemeToggle(){let dark=true;const t=document.getElementById('themeToggle'),k=document.getElementById('themeKnob');t.addEventListener('click',()=>{dark=!dark;document.documentElement.classList.toggle('dark',dark);k.textContent=dark?'🌙':'☀️';k.classList.toggle('on',dark);t.classList.toggle('on',dark)})}

@@ -1,0 +1,4 @@
+/* ─── FOOTER ─── */
+    footer { background:#030810; border-top:1px solid rgba(20,185,138,.1); }
+    .social-btn { width:40px; height:40px; border-radius:10px; border:1px solid rgba(255,255,255,.1); display:flex; align-items:center; justify-content:center; color:#64748b; text-decoration:none; transition:all .25s cubic-bezier(.34,1.56,.64,1); font-size:.85rem; font-weight:700; }
+    .social-btn:hover { border-color:var(--teal); color:var(--teal); transform:translateY(-4px) scale(1.1); background:rgba(20,185,138,.1); }

@@ -1,0 +1,8 @@
+/* ─── SCROLL REVEAL ─── */
+    .reveal, .rev-l, .rev-r {
+      opacity:0; transition: opacity .75s ease, transform .75s ease;
+    }
+    .reveal { transform:translateY(32px); }
+    .rev-l { transform:translateX(-40px); }
+    .rev-r { transform:translateX(40px); }
+    .reveal.in, .rev-l.in, .rev-r.in { opacity:1; transform:none; }

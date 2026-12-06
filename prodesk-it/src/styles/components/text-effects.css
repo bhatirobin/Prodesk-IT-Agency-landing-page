@@ -1,0 +1,8 @@
+/* ─── GRADIENT TEXT ─── */
+    .grad { background:linear-gradient(135deg,var(--teal) 0%,var(--teal-light) 60%,#a7f3d0 100%); -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text; }
+    .shimmer-txt {
+      background:linear-gradient(90deg,var(--teal) 0%,var(--teal-light) 30%,#fff 50%,var(--teal-light) 70%,var(--teal) 100%);
+      background-size:200% auto; -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text;
+      animation:shimmer 3.5s linear infinite;
+    }
+    @keyframes shimmer { 0%{background-position:-200% center} 100%{background-position:200% center} }

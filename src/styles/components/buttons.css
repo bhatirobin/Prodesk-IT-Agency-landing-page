@@ -1,0 +1,20 @@
+/* ─── BUTTONS ─── */
+    .btn-primary {
+      display:inline-flex; align-items:center; gap:.5rem;
+      background: linear-gradient(135deg, #14b98a 0%, #0d9370 100%);
+      color:#fff; font-weight:600; font-size:.9rem; letter-spacing:.01em;
+      padding:.8rem 1.75rem; border-radius:12px; border:none; cursor:pointer;
+      transition: transform .2s, box-shadow .2s, filter .2s;
+      box-shadow: 0 4px 24px rgba(20,185,138,.35), inset 0 1px 0 rgba(255,255,255,.15);
+      text-decoration:none;
+    }
+    .btn-primary:hover { transform:translateY(-3px) scale(1.02); box-shadow:0 12px 40px rgba(20,185,138,.5); filter:brightness(1.08); }
+    .btn-primary:active { transform:translateY(0) scale(.98); }
+    .btn-ghost {
+      display:inline-flex; align-items:center; gap:.5rem;
+      border: 1.5px solid rgba(20,185,138,.4); color:var(--teal); font-weight:600;
+      font-size:.9rem; padding:.8rem 1.75rem; border-radius:12px; cursor:pointer;
+      background:transparent; text-decoration:none;
+      transition: all .25s ease;
+    }
+    .btn-ghost:hover { background:rgba(20,185,138,.1); border-color:var(--teal); transform:translateY(-2px); box-shadow:0 8px 24px rgba(20,185,138,.2); }

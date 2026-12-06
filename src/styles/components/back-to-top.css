@@ -1,0 +1,4 @@
+/* ─── BACK TO TOP ─── */
+    #btt { position:fixed; bottom:2rem; right:2rem; z-index:90; width:46px; height:46px; border-radius:12px; background:var(--teal); color:#fff; border:none; cursor:pointer; display:flex; align-items:center; justify-content:center; font-size:1.1rem; box-shadow:0 8px 24px rgba(20,185,138,.4); transition:all .3s cubic-bezier(.34,1.56,.64,1); opacity:0; transform:translateY(20px) scale(.8); }
+    #btt.show { opacity:1; transform:translateY(0) scale(1); }
+    #btt:hover { transform:translateY(-4px) scale(1.1); }

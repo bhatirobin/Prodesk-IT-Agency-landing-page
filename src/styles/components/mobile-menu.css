@@ -1,0 +1,10 @@
+/* ─── MOBILE MENU ─── */
+    #mob-menu { max-height:0; overflow:hidden; transition:max-height .4s cubic-bezier(.4,0,.2,1); background:rgba(5,12,24,.97); backdrop-filter:blur(24px); }
+    #mob-menu.open { max-height:500px; }
+
+  @media(max-width:768px){.hidden-mobile{display:none!important}.show-mobile{display:flex!important}}
+  @media(min-width:769px){.show-mobile{display:none!important}}
+
+
+@media(max-width:768px){.hidden-mobile{display:none!important}.show-mobile{display:flex!important}}
+@media(min-width:769px){.show-mobile{display:none!important}}

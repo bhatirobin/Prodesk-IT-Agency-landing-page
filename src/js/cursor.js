@@ -1,0 +1,1 @@
+export function initCursor(){const c=document.getElementById('cursor'),r=document.getElementById('cursor-ring');if(!c||!r)return;let x=0,y=0,a=0,b=0;document.addEventListener('mousemove',e=>{x=e.clientX;y=e.clientY;c.style.left=x+'px';c.style.top=y+'px'});function frame(){a+=(x-a)*.12;b+=(y-b)*.12;r.style.left=a+'px';r.style.top=b+'px';requestAnimationFrame(frame)}frame()}

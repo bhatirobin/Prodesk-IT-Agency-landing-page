@@ -1,0 +1,5 @@
+/* ─── CURSOR ─── */
+    .cursor { position:fixed; width:10px; height:10px; background:var(--teal); border-radius:50%; pointer-events:none; z-index:9999; transform:translate(-50%,-50%); transition:width .2s,height .2s,background .2s; mix-blend-mode:screen; }
+    .cursor-ring { position:fixed; width:36px; height:36px; border:1.5px solid rgba(20,185,138,.5); border-radius:50%; pointer-events:none; z-index:9998; transform:translate(-50%,-50%); transition:all .12s ease; }
+    body:has(a:hover) .cursor { width:20px; height:20px; }
+    body:has(a:hover) .cursor-ring { width:56px; height:56px; border-color:var(--teal); }

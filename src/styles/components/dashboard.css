@@ -1,0 +1,12 @@
+/* ─── HERO CARD ─── */
+    .hero-card {
+      background: linear-gradient(150deg, rgba(13,22,40,.98) 0%, rgba(8,15,30,.98) 100%);
+      border: 1px solid rgba(20,185,138,.2); border-radius:24px;
+      box-shadow: 0 40px 80px rgba(0,0,0,.6), 0 0 0 1px rgba(20,185,138,.08);
+    }
+    .bar { border-radius:4px 4px 0 0; animation:growBar .9s ease forwards; transform-origin:bottom; transform:scaleY(0); }
+    @keyframes growBar { to{transform:scaleY(1)} }
+
+.dash-tab { background:rgba(255,255,255,.04); color:#64748b; }
+.dash-tab.active { background:rgba(20,185,138,.15); color:var(--teal); }
+

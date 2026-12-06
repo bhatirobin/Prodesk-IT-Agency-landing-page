@@ -1,0 +1,8 @@
+/* ─── TESTIMONIALS ─── */
+    .testi-card {
+      background:linear-gradient(145deg,rgba(13,22,40,.85),rgba(8,15,30,.9));
+      border:1px solid rgba(255,255,255,.07); border-radius:20px;
+      transition: transform .3s ease, border-color .3s ease;
+    }
+    .testi-card:hover { transform:translateY(-6px); border-color:rgba(20,185,138,.3); }
+    .stars { color:var(--teal); font-size:1rem; letter-spacing:.1em; }

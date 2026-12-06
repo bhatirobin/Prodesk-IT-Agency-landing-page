@@ -1,0 +1,11 @@
+:root {
+      --teal: #14b98a;
+      --teal-light: #5eeac6;
+      --teal-dim: rgba(20,185,138,0.15);
+      --ink-dark: #050c18;
+      --ink-mid: #0d1628;
+      --radius-card: 20px;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; }
+    html { font-family: 'Instrument Sans', sans-serif; scroll-behavior: smooth; }
+    body { background: var(--ink-dark); color: #e2eaf5; overflow-x: hidden; }

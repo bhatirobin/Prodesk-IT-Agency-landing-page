@@ -1,0 +1,1 @@
+export function initFaq(){document.querySelectorAll('[data-action=toggle-faq]').forEach(b=>b.addEventListener('click',()=>{const i=b.parentElement,o=i.classList.contains('open');document.querySelectorAll('.faq-item').forEach(e=>e.classList.remove('open'));if(!o)i.classList.add('open')}))}
